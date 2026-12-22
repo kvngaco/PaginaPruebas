@@ -1,6 +1,7 @@
 import { Hero } from "@/components/sections/hero";
 import { TrustBar } from "@/components/sections/trust-bar";
 import { ServicesGrid } from "@/components/sections/services-grid";
+import { SupportOptions } from "@/components/sections/support-options";
 import { WorkflowShowcase } from "@/components/sections/workflow-showcase";
 import { ProcessSteps } from "@/components/sections/process-steps";
 import { Testimonials } from "@/components/sections/testimonials";
@@ -16,6 +17,7 @@ export default function HomePage() {
       <Hero />
       <TrustBar />
       <ServicesGrid />
+      <SupportOptions variant="cr" />
       <WorkflowShowcase />
       <ProcessSteps />
       <Testimonials />

@@ -68,6 +68,7 @@ export interface LandingDict {
     ctaPrimary: string;
     ctaSecondary: string;
     whatsappContext: string;
+    emailLead: string;
     note: string;
   };
 
@@ -230,6 +231,7 @@ export const dictionaries: Record<Lang, LandingDict> = {
       ctaSecondary: "Message on WhatsApp",
       whatsappContext:
         "Hi, I'd like to book the free diagnosis call about my business.",
+      emailLead: "Prefer email? Write to",
       note: "Serving the US & Latin America · Replies within 1 business hour",
     },
 
@@ -384,6 +386,7 @@ export const dictionaries: Record<Lang, LandingDict> = {
       ctaSecondary: "Escribir por WhatsApp",
       whatsappContext:
         "Hola, quiero agendar la llamada de diagnóstico gratis para mi negocio.",
+      emailLead: "¿Preferís correo? Escribí a",
       note: "Atendemos EE.UU. y Latinoamérica · Respondemos en menos de 1 hora hábil",
     },
 

@@ -8,7 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { AnimatedBlobs } from "@/components/shared/animated-blobs";
 import { quoteCategories } from "@/content/pricing";
-import { siteConfig } from "@/lib/site-config";
+import { buildMailto } from "@/lib/mailto";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
@@ -26,7 +26,7 @@ export function PricingTiers() {
         <div className="mt-14 pt-4 grid gap-6 md:grid-cols-2 lg:grid-cols-4 items-stretch">
           {quoteCategories.map((cat, i) => {
             const Icon = cat.icon;
-            const mailto = `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(cat.emailSubject)}`;
+            const mailto = buildMailto(cat.emailSubject);
             return (
               <motion.div
                 key={cat.id}

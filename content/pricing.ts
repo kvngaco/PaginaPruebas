@@ -23,7 +23,7 @@ export const quoteCategories: QuoteCategory[] = [
     description:
       "Soporte técnico continuo, mantenimiento preventivo y atención prioritaria para que tu operación nunca se detenga.",
     features: [
-      "Soporte ilimitado por WhatsApp y remoto",
+      "Soporte por WhatsApp y remoto, según las horas contratadas",
       "Visita presencial mensual incluida",
       "Mantenimiento preventivo programado",
       "Respaldo automático configurado",

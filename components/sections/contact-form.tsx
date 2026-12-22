@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { buildMailto } from "@/lib/mailto";
 import { siteConfig } from "@/lib/site-config";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
@@ -147,7 +148,7 @@ export function ContactForm() {
             </a>
 
             <a
-              href={`mailto:${siteConfig.contact.email}`}
+              href={buildMailto()}
               className="block rounded-2xl border border-border bg-card p-6 shadow-card hover:shadow-card-hover transition-shadow"
             >
               <span className="grid place-items-center size-11 rounded-xl bg-primary text-primary-foreground">

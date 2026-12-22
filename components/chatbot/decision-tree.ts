@@ -64,7 +64,7 @@ export const decisionTree: Record<NodeId, ChatNode> = {
   support_maintenance: {
     id: "support_maintenance",
     message:
-      "Tenemos planes de mantenimiento mensual desde ₡85.000 que incluyen visitas, soporte ilimitado por WhatsApp y respaldos automáticos. Ideal para oficinas y pymes. ¿Te paso los detalles por WhatsApp?",
+      "Tenemos planes de mantenimiento mensual desde ₡85.000 que incluyen visitas, soporte por WhatsApp según las horas contratadas y respaldos automáticos. Ideal para oficinas y pymes. ¿Te paso los detalles por WhatsApp?",
     options: [
       { label: "✅ Sí, envíenme detalles", nextId: "whatsapp_support_maintenance" },
       back,

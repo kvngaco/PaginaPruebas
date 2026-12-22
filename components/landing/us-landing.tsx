@@ -12,6 +12,8 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { AnimatedBlobs } from "@/components/shared/animated-blobs";
+import { SupportOptions } from "@/components/sections/support-options";
+import { buildMailto } from "@/lib/mailto";
 import { siteConfig } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
 import { dictionaries, type Lang, type LandingDict } from "@/content/us-landing";
@@ -36,6 +38,7 @@ export function UsLanding({ lang }: { lang: Lang }) {
         <Hero dict={dict} />
         <TrustBar dict={dict} />
         <Services dict={dict} />
+        <SupportOptions variant={lang === "en" ? "us-en" : "us-es"} />
         <Portfolio dict={dict} />
         <WhyNearshore dict={dict} />
         <Process dict={dict} />
@@ -329,7 +332,7 @@ function Process({ dict }: { dict: LandingDict }) {
 /* --------------------------------- FinalCta -------------------------------- */
 
 function FinalCta({ dict }: { dict: LandingDict }) {
-  const { finalCta } = dict;
+  const { finalCta, hero } = dict;
   return (
     <section id="contact" className="section-y relative overflow-hidden">
       <div aria-hidden className="absolute inset-0 -z-10 gradient-brand opacity-[0.06]" />
@@ -353,9 +356,17 @@ function FinalCta({ dict }: { dict: LandingDict }) {
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="text-base">
-            <a href={`mailto:${siteConfig.contact.email}`}>{finalCta.ctaSecondary}</a>
+            <a href={wa(hero.whatsappContext)} target="_blank" rel="noopener noreferrer">
+              {finalCta.ctaSecondary}
+            </a>
           </Button>
         </div>
+        <p className="mt-5 text-sm">
+          {finalCta.emailLead}{" "}
+          <a href={buildMailto()} className="font-medium text-primary hover:underline">
+            {siteConfig.contact.email}
+          </a>
+        </p>
         <p className="mt-5 text-sm text-muted-foreground">{finalCta.note}</p>
       </div>
     </section>

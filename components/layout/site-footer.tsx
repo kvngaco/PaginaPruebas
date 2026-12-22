@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Microchip, Phone } from "lucide-react";
+import { buildMailto } from "@/lib/mailto";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/content/services";
 
@@ -125,7 +126,7 @@ export function SiteFooter() {
               </li>
               <li className="flex gap-3">
                 <Mail className="size-4 mt-0.5 text-muted-foreground" />
-                <a href={`mailto:${siteConfig.contact.email}`} className="hover:text-primary transition-colors">
+                <a href={buildMailto()} className="hover:text-primary transition-colors">
                   {siteConfig.contact.email}
                 </a>
               </li>

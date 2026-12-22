@@ -10,7 +10,8 @@ export const siteConfig = {
   contact: {
     whatsappNumber: "50661386223",
     whatsappDisplay: "+506 6138-6223",
-    email: "info@easytechservices.cr",
+    email: "keylan@easytech-us.com",
+    emailCc: "kevin@easytech-us.com",
     location: "San José, Costa Rica",
     schedule: {
       weekday: "Lun–Vie 8am–6pm",
